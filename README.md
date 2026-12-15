@@ -1,3 +1,12 @@
+<p align="center">
+  <a href="https://aline.co">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/aline-logo-dark.svg">
+      <img alt="Aline" src="assets/aline-logo-light.svg" width="200">
+    </picture>
+  </a>
+</p>
+
 # Aline Community
 
 Agent skills for in-house legal teams, published by [Aline](https://aline.co).
@@ -6,6 +15,28 @@ Each skill is a folder with a `SKILL.md` file in the open [Agent Skills](https:/
 
 [![Validate skills](https://github.com/alineco/aline-community/actions/workflows/validate.yml/badge.svg)](https://github.com/alineco/aline-community/actions/workflows/validate.yml)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
+> [!IMPORTANT]
+> **What these skills produce is a draft for a lawyer to review. It is not legal advice.** A skill can miss an issue, misread a clause or assume the wrong jurisdiction. A qualified lawyer checks the result and is responsible for anything that is signed, sent or relied on.
+>
+> **The skills do not state Aline's legal positions.** A checklist, a risk flag or a summary of the law is there to support the reviewing lawyer's own analysis. The law in many of these areas changes, so check it before you rely on it.
+
+## Quick start
+
+### In Aline
+
+Every skill here is already in Aline. Open **Community** in the left menu, pick a skill, and add it to your organization. In chat, type `/` and the skill name to run it.
+
+### In Claude Code
+
+```
+/plugin marketplace add alineco/aline-community
+/plugin install aline-legal@aline-community
+```
+
+### In another agent
+
+Copy a folder from `skills/` into the folder your agent reads skills from.
 
 ## Skills
 
@@ -47,23 +78,6 @@ Each skill is a folder with a `SKILL.md` file in the open [Agent Skills](https:/
 | [Legal Alert Review](skills/legal-alert-review) | Reads a legal or regulatory alert and says whether and how it applies to your company, what it affects and what to do next. Use when a law firm alert or a regulatory update lands and you need to know if it matters. |
 <!-- skills:end -->
 
-## Use the skills
-
-### In Aline
-
-Every skill here is already in Aline. Open **Community** in the left menu, pick a skill, and add it to your organization. In chat, type `/` and the skill name to run it.
-
-### In Claude Code
-
-```
-/plugin marketplace add alineco/aline-community
-/plugin install aline-legal@aline-community
-```
-
-### In another agent
-
-Copy a folder from `skills/` into the folder your agent reads skills from.
-
 ## How a skill is laid out
 
 ```
@@ -90,10 +104,6 @@ metadata:
 ## Contributing
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) before you open a pull request. Every pull request runs `npm run check`, which validates each `SKILL.md` and checks that this README and `.claude-plugin/marketplace.json` are up to date.
-
-## Disclaimer
-
-These skills help with legal work. They are not legal advice, and a qualified lawyer should review what they produce before anyone relies on it.
 
 ## License
 
